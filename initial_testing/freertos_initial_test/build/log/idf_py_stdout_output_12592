@@ -1,0 +1,418 @@
+Command: C:\Espressif\tools\python\v6.1.1\venv\Scripts\python.exe C:\esp\v6.1.1\esp-idf\tools/idf_monitor.py -p COM10 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 G:\esp\freertos_initial_test\build\freertos_initial_test.elf G:\esp\freertos_initial_test\build\bootloader\bootloader.elf -m 'C:\Espressif\tools\python\v6.1.1\venv\Scripts\python.exe' 'C:\esp\v6.1.1\esp-idf\tools\idf.py' '-p' 'COM10' --force-color
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6100
+load:0x40078000,len:15776
+ho 0 tail 12 room 4
+load:0x40080400,len:3944
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Nov 28 2026 23:03:33[0m
+[0;32mI (30) boot: chip revision: v3.1[0m
+[0;32mI (30) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (34) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (38) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (41) boot: Partition Table:[0m
+[0;32mI (44) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (50) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (57) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (63) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (70) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=0901ch ( 36892) map[0m
+[0;32mI (90) esp_image: segment 1: paddr=00019044 vaddr=3ffb0000 size=02b4ch ( 11084) load[0m
+[0;32mI (95) esp_image: segment 2: paddr=0001bb98 vaddr=40080000 size=04480h ( 17536) load[0m
+[0;32mI (103) esp_image: segment 3: paddr=00020020 vaddr=400d0020 size=0d89ch ( 55452) map[0m
+[0;32mI (123) esp_image: segment 4: paddr=0002d8c4 vaddr=40084480 size=068b8h ( 26808) load[0m
+[0;32mI (134) esp_image: segment 5: paddr=00034184 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (140) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (147) cpu_start: Multicore app[0m
+[0;32mI (156) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (156) cpu_start: Pro cpu start user code[0m
+[0;32mI (156) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (158) app_init: Application information:[0m
+[0;32mI (162) app_init: Project name:     freertos_initial_test[0m
+[0;32mI (167) app_init: App version:      1[0m
+[0;32mI (170) app_init: Compile time:     Nov 28 2026 23:02:29[0m
+[0;32mI (175) app_init: ELF file SHA256:  89bab7872...[0m
+[0;32mI (179) app_init: ESP-IDF:          v6.1.1[0m
+[0;32mI (183) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (187) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (191) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (195) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (201) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (206) heap_init: At 3FFB3588 len 0002CA78 (178 KiB): DRAM[0m
+[0;32mI (212) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (217) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (222) heap_init: At 4008AD38 len 000152C8 (84 KiB): IRAM[0m
+[0;33mW (229) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (241) spi_flash: detected chip: generic[0m
+[0;32mI (244) spi_flash: flash io: dio[0m
+[0;33mW (247) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (261) main_task: Started on CPU0[0m
+[0;32mI (261) main_task: Calling app_main()[0m
+[0;32mI (261) blink-led: Starting FreeRTOS task...[0m
+[0;32mI (261) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (271) blink-led: Turning LED at pin 27 OFF[0m
+[0;32mI (281) main_task: Returned from app_main()[0m
+[0;32mI (521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (1021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (1271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (1271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (1281) blink-led: Turning LED at pin 27 ON[0m
+[0;32mI (1521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (1771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (1771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (2021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (2271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (2271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (2281) blink-led: Turning LED at pin 27 OFF[0m
+[0;32mI (2521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (2771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (2771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (3021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (3271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (3271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (3281) blink-led: Turning LED at pin 27 ON[0m
+[0;32mI (3521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (3771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (3771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (4021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (4271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (4271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (4281) blink-led: Turning LED at pin 27 OFF[0m
+[0;32mI (4521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (4771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (4771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (5021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (5271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (5271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (5281) blink-led: Turning LED at pin 27 ON[0m
+[0;32mI (5521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (5771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (5771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (6021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (6271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (6271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (6281) blink-led: Turning LED at pin 27 OFF[0m
+[0;32mI (6521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (6771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (6771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (7021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (7271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (7271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (7281) blink-led: Turning LED at pin 27 ON[0m
+[0;32mI (7521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (7771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (7771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (8021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (8271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (8271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (8281) blink-led: Turning LED at pin 27 OFF[0m
+[0;32mI (8521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (8771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (8771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (9021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (9271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (9271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (9281) blink-led: Turning LED at pin 27 ON[0m
+[0;32mI (9521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (9771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (9771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (10021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (10271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (10271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (10281) blink-led: Turning LED at pin 27 OFF[0m
+[0;32mI (10521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (10771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (10771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (11021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (11271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (11271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (11281) blink-led: Turning LED at pin 27 ON[0m
+[0;32mI (11521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (11771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (11771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (12021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (12271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (12271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (12281) blink-led: Turning LED at pin 27 OFF[0m
+[0;32mI (12521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (12771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (12771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (13021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (13271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (13271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (13281) blink-led: Turning LED at pin 27 ON[0m
+[0;32mI (13521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (13771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (13771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (14021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (14271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (14271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (14281) blink-led: Turning LED at pin 27 OFF[0m
+[0;32mI (14521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (14771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (14771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (15021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (15271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (15271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (15281) blink-led: Turning LED at pin 27 ON[0m
+[0;32mI (15521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (15771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (15771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (16021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (16271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (16271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (16281) blink-led: Turning LED at pin 27 OFF[0m
+[0;32mI (16521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (16771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (16771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (17021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (17271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (17271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (17281) blink-led: Turning LED at pin 27 ON[0m
+[0;32mI (17521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (17771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (17771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (18021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (18271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (18271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (18281) blink-led: Turning LED at pin 27 OFF[0m
+[0;32mI (18521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (18771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (18771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (19021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (19271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (19271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (19281) blink-led: Turning LED at pin 27 ON[0m
+[0;32mI (19521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (19771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (19771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (20021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (20271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (20271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (20281) blink-led: Turning LED at pin 27 OFF[0m
+[0;32mI (20521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (20771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (20771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (21021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (21271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (21271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (21281) blink-led: Turning LED at pin 27 ON[0m
+[0;32mI (21521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (21771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (21771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (22021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (22271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (22271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (22281) blink-led: Turning LED at pin 27 OFF[0m
+[0;32mI (22521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (22771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (22771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (23021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (23271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (23271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (23281) blink-led: Turning LED at pin 27 ON[0m
+[0;32mI (23521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (23771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (23771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (24021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (24271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (24271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (24281) blink-led: Turning LED at pin 27 OFF[0m
+[0;32mI (24521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (24771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (24771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (25021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (25271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (25271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (25281) blink-led: Turning LED at pin 27 ON[0m
+[0;32mI (25521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (25771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (25771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (26021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (26271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (26271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (26281) blink-led: Turning LED at pin 27 OFF[0m
+[0;32mI (26521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (26771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (26771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (27021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (27271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (27271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (27281) blink-led: Turning LED at pin 27 ON[0m
+[0;32mI (27521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (27771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (27771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (28021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (28271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (28271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (28281) blink-led: Turning LED at pin 27 OFF[0m
+[0;32mI (28521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (28771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (28771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (29021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (29271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (29271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (29281) blink-led: Turning LED at pin 27 ON[0m
+[0;32mI (29521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (29771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (29771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (30021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (30271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (30271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (30281) blink-led: Turning LED at pin 27 OFF[0m
+[0;32mI (30521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (30771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (30771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (31021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (31271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (31271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (31281) blink-led: Turning LED at pin 27 ON[0m
+[0;32mI (31521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (31771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (31771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (32021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (32271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (32271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (32281) blink-led: Turning LED at pin 27 OFF[0m
+[0;32mI (32521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (32771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (32771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (33021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (33271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (33271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (33281) blink-led: Turning LED at pin 27 ON[0m
+[0;32mI (33521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (33771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (33771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (34021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (34271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (34271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (34281) blink-led: Turning LED at pin 27 OFF[0m
+[0;32mI (34521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (34771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (34771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (35021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (35271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (35271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (35281) blink-led: Turning LED at pin 27 ON[0m
+[0;32mI (35521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (35771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (35771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (36021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (36271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (36271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (36281) blink-led: Turning LED at pin 27 OFF[0m
+[0;32mI (36521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (36771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (36771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (37021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (37271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (37271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (37281) blink-led: Turning LED at pin 27 ON[0m
+[0;32mI (37521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (37771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (37771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (38021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (38271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (38271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (38281) blink-led: Turning LED at pin 27 OFF[0m
+[0;32mI (38521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (38771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (38771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (39021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (39271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (39271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (39281) blink-led: Turning LED at pin 27 ON[0m
+[0;32mI (39521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (39771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (39771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (40021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (40271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (40271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (40281) blink-led: Turning LED at pin 27 OFF[0m
+[0;32mI (40521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (40771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (40771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (41021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (41271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (41271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (41281) blink-led: Turning LED at pin 27 ON[0m
+[0;32mI (41521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (41771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (41771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (42021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (42271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (42271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (42281) blink-led: Turning LED at pin 27 OFF[0m
+[0;32mI (42521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (42771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (42771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (43021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (43271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (43271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (43281) blink-led: Turning LED at pin 27 ON[0m
+[0;32mI (43521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (43771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (43771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (44021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (44271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (44271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (44281) blink-led: Turning LED at pin 27 OFF[0m
+[0;32mI (44521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (44771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (44771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (45021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (45271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (45271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (45281) blink-led: Turning LED at pin 27 ON[0m
+[0;32mI (45521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (45771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (45771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (46021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (46271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (46271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (46281) blink-led: Turning LED at pin 27 OFF[0m
+[0;32mI (46521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (46771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (46771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (47021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (47271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (47271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (47281) blink-led: Turning LED at pin 27 ON[0m
+[0;32mI (47521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (47771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (47771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (48021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (48271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (48271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (48281) blink-led: Turning LED at pin 27 OFF[0m
+[0;32mI (48521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (48771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (48771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (49021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (49271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (49271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (49281) blink-led: Turning LED at pin 27 ON[0m
+[0;32mI (49521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (49771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (49771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (50021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (50271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (50271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (50281) blink-led: Turning LED at pin 27 OFF[0m
+[0;32mI (50521) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (50771) blink-led: Turning LED at pin 14 ON[0m
+[0;32mI (50771) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (51021) blink-led: Turning LED at pin 13 ON[0m
+[0;32mI (51271) blink-led: Turning LED at pin 14 OFF[0m
+[0;32mI (51271) blink-led: Turning LED at pin 13 OFF[0m
+[0;32mI (51281) blink-led: Turning LED at pin 27 ON[0m
+[0;32mI (51521) blink-led: Turning LED at pin 13 ON[0m

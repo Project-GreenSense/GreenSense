@@ -1,0 +1,408 @@
+Command: C:\Espressif\tools\python\v6.1.1\venv\Scripts\python.exe C:\esp\v6.1.1\esp-idf\tools/idf_monitor.py -p COM10 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 G:\esp\freertos_initial_test\build\freertos_initial_test.elf G:\esp\freertos_initial_test\build\bootloader\bootloader.elf -m 'C:\Espressif\tools\python\v6.1.1\venv\Scripts\python.exe' 'C:\esp\v6.1.1\esp-idf\tools\idf.py' '-p' 'COM10' --force-color
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6100
+load:0x40078000,len:15776
+ho 0 tail 12 room 4
+load:0x40080400,len:3944
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Nov 28 2026 23:03:33[0m
+[0;32mI (30) boot: chip revision: v3.1[0m
+[0;32mI (30) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (34) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (38) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (41) boot: Partition Table:[0m
+[0;32mI (44) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (50) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (57) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (63) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (70) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=08fbch ( 36796) map[0m
+[0;32mI (90) esp_image: segment 1: paddr=00018fe4 vaddr=3ffb0000 size=02b2ch ( 11052) load[0m
+[0;32mI (95) esp_image: segment 2: paddr=0001bb18 vaddr=40080000 size=04500h ( 17664) load[0m
+[0;32mI (103) esp_image: segment 3: paddr=00020020 vaddr=400d0020 size=0d824h ( 55332) map[0m
+[0;32mI (123) esp_image: segment 4: paddr=0002d84c vaddr=40084500 size=06838h ( 26680) load[0m
+[0;32mI (134) esp_image: segment 5: paddr=0003408c vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (140) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (147) cpu_start: Multicore app[0m
+[0;32mI (156) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (156) cpu_start: Pro cpu start user code[0m
+[0;32mI (156) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (158) app_init: Application information:[0m
+[0;32mI (162) app_init: Project name:     freertos_initial_test[0m
+[0;32mI (167) app_init: App version:      1[0m
+[0;32mI (170) app_init: Compile time:     Nov 28 2026 23:02:29[0m
+[0;32mI (175) app_init: ELF file SHA256:  91cd721a8...[0m
+[0;32mI (179) app_init: ESP-IDF:          v6.1.1[0m
+[0;32mI (183) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (187) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (191) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (195) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (201) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (206) heap_init: At 3FFB3568 len 0002CA98 (178 KiB): DRAM[0m
+[0;32mI (212) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (217) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (222) heap_init: At 4008AD38 len 000152C8 (84 KiB): IRAM[0m
+[0;33mW (229) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (241) spi_flash: detected chip: generic[0m
+[0;32mI (244) spi_flash: flash io: dio[0m
+[0;33mW (247) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (261) main_task: Started on CPU0[0m
+[0;32mI (261) main_task: Calling app_main()[0m
+[0;32mI (261) blink-led: Turning the LED OFF[0m
+[0;32mI (361) blink-led: Turning the LED ON[0m
+[0;32mI (461) blink-led: Turning the LED OFF[0m
+[0;32mI (561) blink-led: Turning the LED ON[0m
+[0;32mI (661) blink-led: Turning the LED OFF[0m
+[0;32mI (761) blink-led: Turning the LED ON[0m
+[0;32mI (861) blink-led: Turning the LED OFF[0m
+[0;32mI (961) blink-led: Turning the LED ON[0m
+[0;32mI (1061) blink-led: Turning the LED OFF[0m
+[0;32mI (1161) blink-led: Turning the LED ON[0m
+[0;32mI (1261) blink-led: Turning the LED OFF[0m
+[0;32mI (1361) blink-led: Turning the LED ON[0m
+[0;32mI (1461) blink-led: Turning the LED OFF[0m
+[0;32mI (1561) blink-led: Turning the LED ON[0m
+[0;32mI (1661) blink-led: Turning the LED OFF[0m
+[0;32mI (1761) blink-led: Turning the LED ON[0m
+[0;32mI (1861) blink-led: Turning the LED OFF[0m
+[0;32mI (1961) blink-led: Turning the LED ON[0m
+[0;32mI (2061) blink-led: Turning the LED OFF[0m
+[0;32mI (2161) blink-led: Turning the LED ON[0m
+[0;32mI (2261) blink-led: Turning the LED OFF[0m
+[0;32mI (2361) blink-led: Turning the LED ON[0m
+[0;32mI (2461) blink-led: Turning the LED OFF[0m
+[0;32mI (2561) blink-led: Turning the LED ON[0m
+[0;32mI (2661) blink-led: Turning the LED OFF[0m
+[0;32mI (2761) blink-led: Turning the LED ON[0m
+[0;32mI (2861) blink-led: Turning the LED OFF[0m
+[0;32mI (2961) blink-led: Turning the LED ON[0m
+[0;32mI (3061) blink-led: Turning the LED OFF[0m
+[0;32mI (3161) blink-led: Turning the LED ON[0m
+[0;32mI (3261) blink-led: Turning the LED OFF[0m
+[0;32mI (3361) blink-led: Turning the LED ON[0m
+[0;32mI (3461) blink-led: Turning the LED OFF[0m
+[0;32mI (3561) blink-led: Turning the LED ON[0m
+[0;32mI (3661) blink-led: Turning the LED OFF[0m
+[0;32mI (3761) blink-led: Turning the LED ON[0m
+[0;32mI (3861) blink-led: Turning the LED OFF[0m
+[0;32mI (3961) blink-led: Turning the LED ON[0m
+[0;32mI (4061) blink-led: Turning the LED OFF[0m
+[0;32mI (4161) blink-led: Turning the LED ON[0m
+[0;32mI (4261) blink-led: Turning the LED OFF[0m
+[0;32mI (4361) blink-led: Turning the LED ON[0m
+[0;32mI (4461) blink-led: Turning the LED OFF[0m
+[0;32mI (4561) blink-led: Turning the LED ON[0m
+[0;32mI (4661) blink-led: Turning the LED OFF[0m
+[0;32mI (4761) blink-led: Turning the LED ON[0m
+[0;32mI (4861) blink-led: Turning the LED OFF[0m
+[0;32mI (4961) blink-led: Turning the LED ON[0m
+[0;32mI (5061) blink-led: Turning the LED OFF[0m
+[0;32mI (5161) blink-led: Turning the LED ON[0m
+[0;32mI (5261) blink-led: Turning the LED OFF[0m
+[0;32mI (5361) blink-led: Turning the LED ON[0m
+[0;32mI (5461) blink-led: Turning the LED OFF[0m
+[0;32mI (5561) blink-led: Turning the LED ON[0m
+[0;32mI (5661) blink-led: Turning the LED OFF[0m
+[0;32mI (5761) blink-led: Turning the LED ON[0m
+[0;32mI (5861) blink-led: Turning the LED OFF[0m
+[0;32mI (5961) blink-led: Turning the LED ON[0m
+[0;32mI (6061) blink-led: Turning the LED OFF[0m
+[0;32mI (6161) blink-led: Turning the LED ON[0m
+[0;32mI (6261) blink-led: Turning the LED OFF[0m
+[0;32mI (6361) blink-led: Turning the LED ON[0m
+[0;32mI (6461) blink-led: Turning the LED OFF[0m
+[0;32mI (6561) blink-led: Turning the LED ON[0m
+[0;32mI (6661) blink-led: Turning the LED OFF[0m
+[0;32mI (6761) blink-led: Turning the LED ON[0m
+[0;32mI (6861) blink-led: Turning the LED OFF[0m
+[0;32mI (6961) blink-led: Turning the LED ON[0m
+[0;32mI (7061) blink-led: Turning the LED OFF[0m
+[0;32mI (7161) blink-led: Turning the LED ON[0m
+[0;32mI (7261) blink-led: Turning the LED OFF[0m
+[0;32mI (7361) blink-led: Turning the LED ON[0m
+[0;32mI (7461) blink-led: Turning the LED OFF[0m
+[0;32mI (7561) blink-led: Turning the LED ON[0m
+[0;32mI (7661) blink-led: Turning the LED OFF[0m
+[0;32mI (7761) blink-led: Turning the LED ON[0m
+[0;32mI (7861) blink-led: Turning the LED OFF[0m
+[0;32mI (7961) blink-led: Turning the LED ON[0m
+[0;32mI (8061) blink-led: Turning the LED OFF[0m
+[0;32mI (8161) blink-led: Turning the LED ON[0m
+[0;32mI (8261) blink-led: Turning the LED OFF[0m
+[0;32mI (8361) blink-led: Turning the LED ON[0m
+[0;32mI (8461) blink-led: Turning the LED OFF[0m
+[0;32mI (8561) blink-led: Turning the LED ON[0m
+[0;32mI (8661) blink-led: Turning the LED OFF[0m
+[0;32mI (8761) blink-led: Turning the LED ON[0m
+[0;32mI (8861) blink-led: Turning the LED OFF[0m
+[0;32mI (8961) blink-led: Turning the LED ON[0m
+[0;32mI (9061) blink-led: Turning the LED OFF[0m
+[0;32mI (9161) blink-led: Turning the LED ON[0m
+[0;32mI (9261) blink-led: Turning the LED OFF[0m
+[0;32mI (9361) blink-led: Turning the LED ON[0m
+[0;32mI (9461) blink-led: Turning the LED OFF[0m
+[0;32mI (9561) blink-led: Turning the LED ON[0m
+[0;32mI (9661) blink-led: Turning the LED OFF[0m
+[0;32mI (9761) blink-led: Turning the LED ON[0m
+[0;32mI (9861) blink-led: Turning the LED OFF[0m
+[0;32mI (9961) blink-led: Turning the LED ON[0m
+[0;32mI (10061) blink-led: Turning the LED OFF[0m
+[0;32mI (10161) blink-led: Turning the LED ON[0m
+[0;32mI (10261) blink-led: Turning the LED OFF[0m
+[0;32mI (10361) blink-led: Turning the LED ON[0m
+[0;32mI (10461) blink-led: Turning the LED OFF[0m
+[0;32mI (10561) blink-led: Turning the LED ON[0m
+[0;32mI (10661) blink-led: Turning the LED OFF[0m
+[0;32mI (10761) blink-led: Turning the LED ON[0m
+[0;32mI (10861) blink-led: Turning the LED OFF[0m
+[0;32mI (10961) blink-led: Turning the LED ON[0m
+[0;32mI (11061) blink-led: Turning the LED OFF[0m
+[0;32mI (11161) blink-led: Turning the LED ON[0m
+[0;32mI (11261) blink-led: Turning the LED OFF[0m
+[0;32mI (11361) blink-led: Turning the LED ON[0m
+[0;32mI (11461) blink-led: Turning the LED OFF[0m
+[0;32mI (11561) blink-led: Turning the LED ON[0m
+[0;32mI (11661) blink-led: Turning the LED OFF[0m
+[0;32mI (11761) blink-led: Turning the LED ON[0m
+[0;32mI (11861) blink-led: Turning the LED OFF[0m
+[0;32mI (11961) blink-led: Turning the LED ON[0m
+[0;32mI (12061) blink-led: Turning the LED OFF[0m
+[0;32mI (12161) blink-led: Turning the LED ON[0m
+[0;32mI (12261) blink-led: Turning the LED OFF[0m
+[0;32mI (12361) blink-led: Turning the LED ON[0m
+[0;32mI (12461) blink-led: Turning the LED OFF[0m
+[0;32mI (12561) blink-led: Turning the LED ON[0m
+[0;32mI (12661) blink-led: Turning the LED OFF[0m
+[0;32mI (12761) blink-led: Turning the LED ON[0m
+[0;32mI (12861) blink-led: Turning the LED OFF[0m
+[0;32mI (12961) blink-led: Turning the LED ON[0m
+[0;32mI (13061) blink-led: Turning the LED OFF[0m
+[0;32mI (13161) blink-led: Turning the LED ON[0m
+[0;32mI (13261) blink-led: Turning the LED OFF[0m
+[0;32mI (13361) blink-led: Turning the LED ON[0m
+[0;32mI (13461) blink-led: Turning the LED OFF[0m
+[0;32mI (13561) blink-led: Turning the LED ON[0m
+[0;32mI (13661) blink-led: Turning the LED OFF[0m
+[0;32mI (13761) blink-led: Turning the LED ON[0m
+[0;32mI (13861) blink-led: Turning the LED OFF[0m
+[0;32mI (13961) blink-led: Turning the LED ON[0m
+[0;32mI (14061) blink-led: Turning the LED OFF[0m
+[0;32mI (14161) blink-led: Turning the LED ON[0m
+[0;32mI (14261) blink-led: Turning the LED OFF[0m
+[0;32mI (14361) blink-led: Turning the LED ON[0m
+[0;32mI (14461) blink-led: Turning the LED OFF[0m
+[0;32mI (14561) blink-led: Turning the LED ON[0m
+[0;32mI (14661) blink-led: Turning the LED OFF[0m
+[0;32mI (14761) blink-led: Turning the LED ON[0m
+[0;32mI (14861) blink-led: Turning the LED OFF[0m
+[0;32mI (14961) blink-led: Turning the LED ON[0m
+[0;32mI (15061) blink-led: Turning the LED OFF[0m
+[0;32mI (15161) blink-led: Turning the LED ON[0m
+[0;32mI (15261) blink-led: Turning the LED OFF[0m
+[0;32mI (15361) blink-led: Turning the LED ON[0m
+[0;32mI (15461) blink-led: Turning the LED OFF[0m
+[0;32mI (15561) blink-led: Turning the LED ON[0m
+[0;32mI (15661) blink-led: Turning the LED OFF[0m
+[0;32mI (15761) blink-led: Turning the LED ON[0m
+[0;32mI (15861) blink-led: Turning the LED OFF[0m
+[0;32mI (15961) blink-led: Turning the LED ON[0m
+[0;32mI (16061) blink-led: Turning the LED OFF[0m
+[0;32mI (16161) blink-led: Turning the LED ON[0m
+[0;32mI (16261) blink-led: Turning the LED OFF[0m
+[0;32mI (16361) blink-led: Turning the LED ON[0m
+[0;32mI (16461) blink-led: Turning the LED OFF[0m
+[0;32mI (16561) blink-led: Turning the LED ON[0m
+[0;32mI (16661) blink-led: Turning the LED OFF[0m
+[0;32mI (16761) blink-led: Turning the LED ON[0m
+[0;32mI (16861) blink-led: Turning the LED OFF[0m
+[0;32mI (16961) blink-led: Turning the LED ON[0m
+[0;32mI (17061) blink-led: Turning the LED OFF[0m
+[0;32mI (17161) blink-led: Turning the LED ON[0m
+[0;32mI (17261) blink-led: Turning the LED OFF[0m
+[0;32mI (17361) blink-led: Turning the LED ON[0m
+[0;32mI (17461) blink-led: Turning the LED OFF[0m
+[0;32mI (17561) blink-led: Turning the LED ON[0m
+[0;32mI (17661) blink-led: Turning the LED OFF[0m
+[0;32mI (17761) blink-led: Turning the LED ON[0m
+[0;32mI (17861) blink-led: Turning the LED OFF[0m
+[0;32mI (17961) blink-led: Turning the LED ON[0m
+[0;32mI (18061) blink-led: Turning the LED OFF[0m
+[0;32mI (18161) blink-led: Turning the LED ON[0m
+[0;32mI (18261) blink-led: Turning the LED OFF[0m
+[0;32mI (18361) blink-led: Turning the LED ON[0m
+[0;32mI (18461) blink-led: Turning the LED OFF[0m
+[0;32mI (18561) blink-led: Turning the LED ON[0m
+[0;32mI (18661) blink-led: Turning the LED OFF[0m
+[0;32mI (18761) blink-led: Turning the LED ON[0m
+[0;32mI (18861) blink-led: Turning the LED OFF[0m
+[0;32mI (18961) blink-led: Turning the LED ON[0m
+[0;32mI (19061) blink-led: Turning the LED OFF[0m
+[0;32mI (19161) blink-led: Turning the LED ON[0m
+[0;32mI (19261) blink-led: Turning the LED OFF[0m
+[0;32mI (19361) blink-led: Turning the LED ON[0m
+[0;32mI (19461) blink-led: Turning the LED OFF[0m
+[0;32mI (19561) blink-led: Turning the LED ON[0m
+[0;32mI (19661) blink-led: Turning the LED OFF[0m
+[0;32mI (19761) blink-led: Turning the LED ON[0m
+[0;32mI (19861) blink-led: Turning the LED OFF[0m
+[0;32mI (19961) blink-led: Turning the LED ON[0m
+[0;32mI (20061) blink-led: Turning the LED OFF[0m
+[0;32mI (20161) blink-led: Turning the LED ON[0m
+[0;32mI (20261) blink-led: Turning the LED OFF[0m
+[0;32mI (20361) blink-led: Turning the LED ON[0m
+[0;32mI (20461) blink-led: Turning the LED OFF[0m
+[0;32mI (20561) blink-led: Turning the LED ON[0m
+[0;32mI (20661) blink-led: Turning the LED OFF[0m
+[0;32mI (20761) blink-led: Turning the LED ON[0m
+[0;32mI (20861) blink-led: Turning the LED OFF[0m
+[0;32mI (20961) blink-led: Turning the LED ON[0m
+[0;32mI (21061) blink-led: Turning the LED OFF[0m
+[0;32mI (21161) blink-led: Turning the LED ON[0m
+[0;32mI (21261) blink-led: Turning the LED OFF[0m
+[0;32mI (21361) blink-led: Turning the LED ON[0m
+[0;32mI (21461) blink-led: Turning the LED OFF[0m
+[0;32mI (21561) blink-led: Turning the LED ON[0m
+[0;32mI (21661) blink-led: Turning the LED OFF[0m
+[0;32mI (21761) blink-led: Turning the LED ON[0m
+[0;32mI (21861) blink-led: Turning the LED OFF[0m
+[0;32mI (21961) blink-led: Turning the LED ON[0m
+[0;32mI (22061) blink-led: Turning the LED OFF[0m
+[0;32mI (22161) blink-led: Turning the LED ON[0m
+[0;32mI (22261) blink-led: Turning the LED OFF[0m
+[0;32mI (22361) blink-led: Turning the LED ON[0m
+[0;32mI (22461) blink-led: Turning the LED OFF[0m
+[0;32mI (22561) blink-led: Turning the LED ON[0m
+[0;32mI (22661) blink-led: Turning the LED OFF[0m
+[0;32mI (22761) blink-led: Turning the LED ON[0m
+[0;32mI (22861) blink-led: Turning the LED OFF[0m
+[0;32mI (22961) blink-led: Turning the LED ON[0m
+[0;32mI (23061) blink-led: Turning the LED OFF[0m
+[0;32mI (23161) blink-led: Turning the LED ON[0m
+[0;32mI (23261) blink-led: Turning the LED OFF[0m
+[0;32mI (23361) blink-led: Turning the LED ON[0m
+[0;32mI (23461) blink-led: Turning the LED OFF[0m
+[0;32mI (23561) blink-led: Turning the LED ON[0m
+[0;32mI (23661) blink-led: Turning the LED OFF[0m
+[0;32mI (23761) blink-led: Turning the LED ON[0m
+[0;32mI (23861) blink-led: Turning the LED OFF[0m
+[0;32mI (23961) blink-led: Turning the LED ON[0m
+[0;32mI (24061) blink-led: Turning the LED OFF[0m
+[0;32mI (24161) blink-led: Turning the LED ON[0m
+[0;32mI (24261) blink-led: Turning the LED OFF[0m
+[0;32mI (24361) blink-led: Turning the LED ON[0m
+[0;32mI (24461) blink-led: Turning the LED OFF[0m
+[0;32mI (24561) blink-led: Turning the LED ON[0m
+[0;32mI (24661) blink-led: Turning the LED OFF[0m
+[0;32mI (24761) blink-led: Turning the LED ON[0m
+[0;32mI (24861) blink-led: Turning the LED OFF[0m
+[0;32mI (24961) blink-led: Turning the LED ON[0m
+[0;32mI (25061) blink-led: Turning the LED OFF[0m
+[0;32mI (25161) blink-led: Turning the LED ON[0m
+[0;32mI (25261) blink-led: Turning the LED OFF[0m
+[0;32mI (25361) blink-led: Turning the LED ON[0m
+[0;32mI (25461) blink-led: Turning the LED OFF[0m
+[0;32mI (25561) blink-led: Turning the LED ON[0m
+[0;32mI (25661) blink-led: Turning the LED OFF[0m
+[0;32mI (25761) blink-led: Turning the LED ON[0m
+[0;32mI (25861) blink-led: Turning the LED OFF[0m
+[0;32mI (25961) blink-led: Turning the LED ON[0m
+[0;32mI (26061) blink-led: Turning the LED OFF[0m
+[0;32mI (26161) blink-led: Turning the LED ON[0m
+[0;32mI (26261) blink-led: Turning the LED OFF[0m
+[0;32mI (26361) blink-led: Turning the LED ON[0m
+[0;32mI (26461) blink-led: Turning the LED OFF[0m
+[0;32mI (26561) blink-led: Turning the LED ON[0m
+[0;32mI (26661) blink-led: Turning the LED OFF[0m
+[0;32mI (26761) blink-led: Turning the LED ON[0m
+[0;32mI (26861) blink-led: Turning the LED OFF[0m
+[0;32mI (26961) blink-led: Turning the LED ON[0m
+[0;32mI (27061) blink-led: Turning the LED OFF[0m
+[0;32mI (27161) blink-led: Turning the LED ON[0m
+[0;32mI (27261) blink-led: Turning the LED OFF[0m
+[0;32mI (27361) blink-led: Turning the LED ON[0m
+[0;32mI (27461) blink-led: Turning the LED OFF[0m
+[0;32mI (27561) blink-led: Turning the LED ON[0m
+[0;32mI (27661) blink-led: Turning the LED OFF[0m
+[0;32mI (27761) blink-led: Turning the LED ON[0m
+[0;32mI (27861) blink-led: Turning the LED OFF[0m
+[0;32mI (27961) blink-led: Turning the LED ON[0m
+[0;32mI (28061) blink-led: Turning the LED OFF[0m
+[0;32mI (28161) blink-led: Turning the LED ON[0m
+[0;32mI (28261) blink-led: Turning the LED OFF[0m
+[0;32mI (28361) blink-led: Turning the LED ON[0m
+[0;32mI (28461) blink-led: Turning the LED OFF[0m
+[0;32mI (28561) blink-led: Turning the LED ON[0m
+[0;32mI (28661) blink-led: Turning the LED OFF[0m
+[0;32mI (28761) blink-led: Turning the LED ON[0m
+[0;32mI (28861) blink-led: Turning the LED OFF[0m
+[0;32mI (28961) blink-led: Turning the LED ON[0m
+[0;32mI (29061) blink-led: Turning the LED OFF[0m
+[0;32mI (29161) blink-led: Turning the LED ON[0m
+[0;32mI (29261) blink-led: Turning the LED OFF[0m
+[0;32mI (29361) blink-led: Turning the LED ON[0m
+[0;32mI (29461) blink-led: Turning the LED OFF[0m
+[0;32mI (29561) blink-led: Turning the LED ON[0m
+[0;32mI (29661) blink-led: Turning the LED OFF[0m
+[0;32mI (29761) blink-led: Turning the LED ON[0m
+[0;32mI (29861) blink-led: Turning the LED OFF[0m
+[0;32mI (29961) blink-led: Turning the LED ON[0m
+[0;32mI (30061) blink-led: Turning the LED OFF[0m
+[0;32mI (30161) blink-led: Turning the LED ON[0m
+[0;32mI (30261) blink-led: Turning the LED OFF[0m
+[0;32mI (30361) blink-led: Turning the LED ON[0m
+[0;32mI (30461) blink-led: Turning the LED OFF[0m
+[0;32mI (30561) blink-led: Turning the LED ON[0m
+[0;32mI (30661) blink-led: Turning the LED OFF[0m
+[0;32mI (30761) blink-led: Turning the LED ON[0m
+[0;32mI (30861) blink-led: Turning the LED OFF[0m
+[0;32mI (30961) blink-led: Turning the LED ON[0m
+[0;32mI (31061) blink-led: Turning the LED OFF[0m
+[0;32mI (31161) blink-led: Turning the LED ON[0m
+[0;32mI (31261) blink-led: Turning the LED OFF[0m
+[0;32mI (31361) blink-led: Turning the LED ON[0m
+[0;32mI (31461) blink-led: Turning the LED OFF[0m
+[0;32mI (31561) blink-led: Turning the LED ON[0m
+[0;32mI (31661) blink-led: Turning the LED OFF[0m
+[0;32mI (31761) blink-led: Turning the LED ON[0m
+[0;32mI (31861) blink-led: Turning the LED OFF[0m
+[0;32mI (31961) blink-led: Turning the LED ON[0m
+[0;32mI (32061) blink-led: Turning the LED OFF[0m
+[0;32mI (32161) blink-led: Turning the LED ON[0m
+[0;32mI (32261) blink-led: Turning the LED OFF[0m
+[0;32mI (32361) blink-led: Turning the LED ON[0m
+[0;32mI (32461) blink-led: Turning the LED OFF[0m
+[0;32mI (32561) blink-led: Turning the LED ON[0m
+[0;32mI (32661) blink-led: Turning the LED OFF[0m
+[0;32mI (32761) blink-led: Turning the LED ON[0m
+[0;32mI (32861) blink-led: Turning the LED OFF[0m
+[0;32mI (32961) blink-led: Turning the LED ON[0m
+[0;32mI (33061) blink-led: Turning the LED OFF[0m
+[0;32mI (33161) blink-led: Turning the LED ON[0m
+[0;32mI (33261) blink-led: Turning the LED OFF[0m
+[0;32mI (33361) blink-led: Turning the LED ON[0m
+[0;32mI (33461) blink-led: Turning the LED OFF[0m
+[0;32mI (33561) blink-led: Turning the LED ON[0m
+[0;32mI (33661) blink-led: Turning the LED OFF[0m
+[0;32mI (33761) blink-led: Turning the LED ON[0m
+[0;32mI (33861) blink-led: Turning the LED OFF[0m
+[0;32mI (33961) blink-led: Turning the LED ON[0m
+[0;32mI (34061) blink-led: Turning the LED OFF[0m
+[0;32mI (34161) blink-led: Turning the LED ON[0m
+[0;32mI (34261) blink-led: Turning the LED OFF[0m
+[0;32mI (34361) blink-led: Turning the LED ON[0m
+[0;32mI (34461) blink-led: Turning the LED OFF[0m
+[0;32mI (34561) blink-led: Turning the LED ON[0m
+[0;32mI (34661) blink-led: Turning the LED OFF[0m
+[0;32mI (34761) blink-led: Turning the LED ON[0m
+[0;32mI (34861) blink-led: Turning the LED OFF[0m
+[0;32mI (34961) blink-led: Turning the LED ON[0m
+[0;32mI (35061) blink-led: Turning the LED OFF[0m
+[0;32mI (35161) blink-led: Turning the LED ON[0m
+[0;32mI (35261) blink-led: Turning the LED OFF[0m
+[0;32mI (35361) blink-led: Turning the LED ON[0m
+[0;32mI (35461) blink-led: Turning the LED OFF[0m

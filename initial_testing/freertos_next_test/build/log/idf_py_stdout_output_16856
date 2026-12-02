@@ -1,0 +1,313 @@
+Command: C:\Espressif\tools\python\v6.1.1\venv\Scripts\python.exe C:\esp\v6.1.1\esp-idf\tools/idf_monitor.py -p COM10 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 G:\esp\freertos_next_test\build\freertos_next_test.elf G:\esp\freertos_next_test\build\bootloader\bootloader.elf -m 'C:\Espressif\tools\python\v6.1.1\venv\Scripts\python.exe' 'C:\esp\v6.1.1\esp-idf\tools\idf.py' '-p' 'COM10' --force-color
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x17 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6100
+load:0x40078000,len:15776
+ho 0 tail 12 room 4
+load:0x40080400,len:3944
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Nov 30 2026 16:33:09[0m
+[0;32mI (30) boot: chip revision: v3.1[0m
+[0;32mI (30) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (34) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (38) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (41) boot: Partition Table:[0m
+[0;32mI (44) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (50) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (57) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (63) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (70) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=08be4h ( 35812) map[0m
+[0;32mI (90) esp_image: segment 1: paddr=00018c0c vaddr=3ffb0000 size=02b2ch ( 11052) load[0m
+[0;32mI (95) esp_image: segment 2: paddr=0001b740 vaddr=40080000 size=048d8h ( 18648) load[0m
+[0;32mI (103) esp_image: segment 3: paddr=00020020 vaddr=400d0020 size=0d324h ( 54052) map[0m
+[0;32mI (122) esp_image: segment 4: paddr=0002d34c vaddr=400848d8 size=06400h ( 25600) load[0m
+[0;32mI (133) esp_image: segment 5: paddr=00033754 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (139) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (146) cpu_start: Multicore app[0m
+[0;32mI (155) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (155) cpu_start: Pro cpu start user code[0m
+[0;32mI (155) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (157) app_init: Application information:[0m
+[0;32mI (161) app_init: Project name:     freertos_next_test[0m
+[0;32mI (165) app_init: App version:      1[0m
+[0;32mI (169) app_init: Compile time:     Nov 30 2026 16:32:04[0m
+[0;32mI (174) app_init: ELF file SHA256:  716503809...[0m
+[0;32mI (178) app_init: ESP-IDF:          v6.1.1[0m
+[0;32mI (182) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (186) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (190) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (194) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (200) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (205) heap_init: At 3FFB3568 len 0002CA98 (178 KiB): DRAM[0m
+[0;32mI (210) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (216) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (221) heap_init: At 4008ACD8 len 00015328 (84 KiB): IRAM[0m
+[0;33mW (228) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (240) spi_flash: detected chip: generic[0m
+[0;32mI (243) spi_flash: flash io: dio[0m
+[0;33mW (246) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (260) main_task: Started on CPU0[0m
+[0;32mI (260) main_task: Calling app_main()[0m
+[0;32mI (280) DHT11: Humidity: 60.0%, temperature: 29.4 C[0m
+[0;32mI (290) main_task: Returned from app_main()[0m
+[0;32mI (2310) DHT11: Humidity: 60.0%, temperature: 29.3 C[0m
+[0;32mI (4330) DHT11: Humidity: 60.0%, temperature: 29.3 C[0m
+[0;32mI (6350) DHT11: Humidity: 60.0%, temperature: 29.5 C[0m
+[0;32mI (8370) DHT11: Humidity: 60.0%, temperature: 29.9 C[0m
+[0;32mI (10390) DHT11: Humidity: 60.0%, temperature: 29.0 C[0m
+[0;32mI (12410) DHT11: Humidity: 60.0%, temperature: 29.8 C[0m
+[0;32mI (14430) DHT11: Humidity: 60.0%, temperature: 29.5 C[0m
+[0;32mI (16450) DHT11: Humidity: 60.0%, temperature: 29.1 C[0m
+[0;32mI (18470) DHT11: Humidity: 60.0%, temperature: 29.6 C[0m
+[0;32mI (20490) DHT11: Humidity: 60.0%, temperature: 29.4 C[0m
+[0;32mI (22510) DHT11: Humidity: 60.0%, temperature: 29.7 C[0m
+[0;32mI (24530) DHT11: Humidity: 60.0%, temperature: 29.3 C[0m
+[0;32mI (26550) DHT11: Humidity: 60.0%, temperature: 29.6 C[0m
+[0;32mI (28570) DHT11: Humidity: 60.0%, temperature: 29.1 C[0m
+[0;32mI (30590) DHT11: Humidity: 60.0%, temperature: 29.7 C[0m
+[0;32mI (32610) DHT11: Humidity: 60.0%, temperature: 29.4 C[0m
+[0;32mI (34630) DHT11: Humidity: 60.0%, temperature: 29.9 C[0m
+[0;32mI (36650) DHT11: Humidity: 60.0%, temperature: 29.7 C[0m
+[0;32mI (38670) DHT11: Humidity: 60.0%, temperature: 29.2 C[0m
+[0;32mI (40690) DHT11: Humidity: 60.0%, temperature: 29.8 C[0m
+[0;32mI (42710) DHT11: Humidity: 60.0%, temperature: 29.9 C[0m
+[0;32mI (44730) DHT11: Humidity: 60.0%, temperature: 29.8 C[0m
+[0;32mI (46750) DHT11: Humidity: 60.0%, temperature: 29.9 C[0m
+[0;32mI (48770) DHT11: Humidity: 60.0%, temperature: 29.3 C[0m
+[0;32mI (50790) DHT11: Humidity: 60.0%, temperature: 29.8 C[0m
+[0;32mI (52810) DHT11: Humidity: 60.0%, temperature: 29.4 C[0m
+[0;32mI (54830) DHT11: Humidity: 60.0%, temperature: 29.0 C[0m
+[0;32mI (56850) DHT11: Humidity: 60.0%, temperature: 29.0 C[0m
+[0;32mI (58870) DHT11: Humidity: 60.0%, temperature: 29.0 C[0m
+[0;32mI (60890) DHT11: Humidity: 60.0%, temperature: 29.9 C[0m
+[0;32mI (62910) DHT11: Humidity: 60.0%, temperature: 29.1 C[0m
+[0;32mI (64930) DHT11: Humidity: 60.0%, temperature: 29.7 C[0m
+[0;32mI (66950) DHT11: Humidity: 60.0%, temperature: 29.1 C[0m
+[0;32mI (68970) DHT11: Humidity: 60.0%, temperature: 29.9 C[0m
+[0;32mI (70990) DHT11: Humidity: 60.0%, temperature: 29.6 C[0m
+[0;32mI (73010) DHT11: Humidity: 64.0%, temperature: 29.1 C[0m
+[0;32mI (75030) DHT11: Humidity: 64.0%, temperature: 29.2 C[0m
+[0;32mI (77050) DHT11: Humidity: 64.0%, temperature: 29.1 C[0m
+[0;32mI (79070) DHT11: Humidity: 64.0%, temperature: 29.8 C[0m
+[0;32mI (81090) DHT11: Humidity: 66.0%, temperature: 29.8 C[0m
+[0;32mI (83110) DHT11: Humidity: 65.0%, temperature: 29.1 C[0m
+[0;32mI (85130) DHT11: Humidity: 64.0%, temperature: 29.2 C[0m
+[0;32mI (87150) DHT11: Humidity: 63.0%, temperature: 29.5 C[0m
+[0;32mI (89170) DHT11: Humidity: 63.0%, temperature: 29.8 C[0m
+[0;32mI (91190) DHT11: Humidity: 62.0%, temperature: 29.6 C[0m
+[0;32mI (93210) DHT11: Humidity: 62.0%, temperature: 29.6 C[0m
+[0;32mI (95230) DHT11: Humidity: 62.0%, temperature: 29.4 C[0m
+[0;32mI (97250) DHT11: Humidity: 61.0%, temperature: 29.5 C[0m
+[0;32mI (99270) DHT11: Humidity: 61.0%, temperature: 29.2 C[0m
+[0;32mI (101290) DHT11: Humidity: 61.0%, temperature: 29.2 C[0m
+[0;32mI (103310) DHT11: Humidity: 61.0%, temperature: 29.3 C[0m
+[0;32mI (105330) DHT11: Humidity: 61.0%, temperature: 29.0 C[0m
+[0;32mI (107350) DHT11: Humidity: 61.0%, temperature: 29.6 C[0m
+[0;32mI (109370) DHT11: Humidity: 61.0%, temperature: 29.9 C[0m
+[0;32mI (111390) DHT11: Humidity: 60.0%, temperature: 29.3 C[0m
+[0;32mI (113410) DHT11: Humidity: 60.0%, temperature: 29.5 C[0m
+[0;32mI (115430) DHT11: Humidity: 60.0%, temperature: 29.1 C[0m
+[0;32mI (117450) DHT11: Humidity: 60.0%, temperature: 29.4 C[0m
+[0;32mI (119470) DHT11: Humidity: 60.0%, temperature: 29.7 C[0m
+[0;32mI (121490) DHT11: Humidity: 60.0%, temperature: 29.0 C[0m
+[0;32mI (123510) DHT11: Humidity: 60.0%, temperature: 29.8 C[0m
+[0;32mI (125530) DHT11: Humidity: 61.0%, temperature: 29.0 C[0m
+[0;32mI (127550) DHT11: Humidity: 62.0%, temperature: 29.5 C[0m
+[0;32mI (129570) DHT11: Humidity: 63.0%, temperature: 29.5 C[0m
+[0;32mI (131590) DHT11: Humidity: 64.0%, temperature: 29.7 C[0m
+[0;32mI (133610) DHT11: Humidity: 65.0%, temperature: 29.0 C[0m
+[0;32mI (135630) DHT11: Humidity: 66.0%, temperature: 29.8 C[0m
+[0;32mI (137650) DHT11: Humidity: 67.0%, temperature: 29.3 C[0m
+[0;32mI (139670) DHT11: Humidity: 67.0%, temperature: 29.4 C[0m
+[0;32mI (141690) DHT11: Humidity: 67.0%, temperature: 29.3 C[0m
+[0;32mI (143710) DHT11: Humidity: 66.0%, temperature: 29.6 C[0m
+[0;32mI (145730) DHT11: Humidity: 66.0%, temperature: 29.4 C[0m
+[0;32mI (147750) DHT11: Humidity: 68.0%, temperature: 29.4 C[0m
+[0;32mI (149770) DHT11: Humidity: 70.0%, temperature: 29.8 C[0m
+[0;32mI (151790) DHT11: Humidity: 74.0%, temperature: 30.9 C[0m
+[0;32mI (153810) DHT11: Humidity: 76.0%, temperature: 30.4 C[0m
+[0;32mI (155830) DHT11: Humidity: 76.0%, temperature: 30.4 C[0m
+[0;32mI (157850) DHT11: Humidity: 78.0%, temperature: 30.9 C[0m
+[0;32mI (159870) DHT11: Humidity: 79.0%, temperature: 30.8 C[0m
+[0;32mI (161890) DHT11: Humidity: 79.0%, temperature: 30.0 C[0m
+[0;32mI (163910) DHT11: Humidity: 80.0%, temperature: 30.6 C[0m
+[0;32mI (165930) DHT11: Humidity: 82.0%, temperature: 30.2 C[0m
+[0;32mI (167950) DHT11: Humidity: 83.0%, temperature: 30.9 C[0m
+[0;32mI (169970) DHT11: Humidity: 83.0%, temperature: 31.9 C[0m
+[0;32mI (171990) DHT11: Humidity: 82.0%, temperature: 31.7 C[0m
+[0;32mI (174010) DHT11: Humidity: 79.0%, temperature: 30.7 C[0m
+[0;32mI (176030) DHT11: Humidity: 78.0%, temperature: 30.1 C[0m
+[0;32mI (178050) DHT11: Humidity: 76.0%, temperature: 30.8 C[0m
+[0;32mI (180070) DHT11: Humidity: 75.0%, temperature: 30.7 C[0m
+[0;32mI (182090) DHT11: Humidity: 74.0%, temperature: 30.6 C[0m
+[0;32mI (184110) DHT11: Humidity: 72.0%, temperature: 30.5 C[0m
+[0;32mI (186130) DHT11: Humidity: 71.0%, temperature: 30.1 C[0m
+[0;32mI (188150) DHT11: Humidity: 70.0%, temperature: 30.7 C[0m
+[0;32mI (190170) DHT11: Humidity: 69.0%, temperature: 30.7 C[0m
+[0;32mI (192190) DHT11: Humidity: 69.0%, temperature: 30.3 C[0m
+[0;32mI (194210) DHT11: Humidity: 68.0%, temperature: 30.5 C[0m
+[0;32mI (196230) DHT11: Humidity: 67.0%, temperature: 30.7 C[0m
+[0;32mI (198250) DHT11: Humidity: 66.0%, temperature: 30.2 C[0m
+[0;32mI (200270) DHT11: Humidity: 66.0%, temperature: 30.5 C[0m
+[0;32mI (202290) DHT11: Humidity: 65.0%, temperature: 30.5 C[0m
+[0;32mI (204310) DHT11: Humidity: 65.0%, temperature: 30.2 C[0m
+[0;32mI (206330) DHT11: Humidity: 64.0%, temperature: 30.2 C[0m
+[0;32mI (208350) DHT11: Humidity: 63.0%, temperature: 30.3 C[0m
+[0;32mI (210370) DHT11: Humidity: 62.0%, temperature: 30.1 C[0m
+[0;32mI (212390) DHT11: Humidity: 62.0%, temperature: 30.1 C[0m
+[0;32mI (214410) DHT11: Humidity: 61.0%, temperature: 30.7 C[0m
+[0;32mI (216430) DHT11: Humidity: 61.0%, temperature: 30.3 C[0m
+[0;32mI (218450) DHT11: Humidity: 60.0%, temperature: 30.9 C[0m
+[0;32mI (220470) DHT11: Humidity: 60.0%, temperature: 30.9 C[0m
+[0;32mI (222490) DHT11: Humidity: 60.0%, temperature: 30.3 C[0m
+[0;32mI (224510) DHT11: Humidity: 59.0%, temperature: 30.3 C[0m
+[0;32mI (226530) DHT11: Humidity: 59.0%, temperature: 30.3 C[0m
+[0;32mI (228550) DHT11: Humidity: 59.0%, temperature: 30.8 C[0m
+[0;32mI (230570) DHT11: Humidity: 59.0%, temperature: 30.1 C[0m
+[0;32mI (232590) DHT11: Humidity: 59.0%, temperature: 30.3 C[0m
+[0;32mI (234610) DHT11: Humidity: 59.0%, temperature: 30.1 C[0m
+[0;32mI (236630) DHT11: Humidity: 59.0%, temperature: 30.7 C[0m
+[0;32mI (238650) DHT11: Humidity: 59.0%, temperature: 30.0 C[0m
+[0;32mI (240670) DHT11: Humidity: 59.0%, temperature: 30.3 C[0m
+[0;32mI (242690) DHT11: Humidity: 58.0%, temperature: 30.5 C[0m
+[0;32mI (244710) DHT11: Humidity: 58.0%, temperature: 30.5 C[0m
+[0;32mI (246730) DHT11: Humidity: 58.0%, temperature: 30.0 C[0m
+[0;32mI (248750) DHT11: Humidity: 58.0%, temperature: 30.3 C[0m
+[0;32mI (250770) DHT11: Humidity: 58.0%, temperature: 30.1 C[0m
+[0;32mI (252790) DHT11: Humidity: 58.0%, temperature: 30.0 C[0m
+[0;32mI (254810) DHT11: Humidity: 58.0%, temperature: 30.4 C[0m
+[0;32mI (256830) DHT11: Humidity: 58.0%, temperature: 30.6 C[0m
+[0;32mI (258850) DHT11: Humidity: 58.0%, temperature: 30.3 C[0m
+[0;32mI (260870) DHT11: Humidity: 58.0%, temperature: 30.4 C[0m
+[0;32mI (262890) DHT11: Humidity: 58.0%, temperature: 30.0 C[0m
+[0;32mI (264910) DHT11: Humidity: 58.0%, temperature: 30.9 C[0m
+[0;32mI (266930) DHT11: Humidity: 58.0%, temperature: 30.1 C[0m
+[0;32mI (268950) DHT11: Humidity: 58.0%, temperature: 30.0 C[0m
+[0;32mI (270970) DHT11: Humidity: 58.0%, temperature: 30.4 C[0m
+[0;32mI (272990) DHT11: Humidity: 58.0%, temperature: 30.7 C[0m
+[0;32mI (275010) DHT11: Humidity: 58.0%, temperature: 30.1 C[0m
+[0;32mI (277030) DHT11: Humidity: 57.0%, temperature: 30.9 C[0m
+[0;32mI (279050) DHT11: Humidity: 57.0%, temperature: 30.2 C[0m
+[0;32mI (281070) DHT11: Humidity: 57.0%, temperature: 30.6 C[0m
+[0;32mI (283090) DHT11: Humidity: 57.0%, temperature: 30.1 C[0m
+[0;32mI (285110) DHT11: Humidity: 57.0%, temperature: 30.1 C[0m
+[0;32mI (287130) DHT11: Humidity: 57.0%, temperature: 30.1 C[0m
+[0;32mI (289150) DHT11: Humidity: 57.0%, temperature: 30.5 C[0m
+[0;32mI (291170) DHT11: Humidity: 57.0%, temperature: 30.4 C[0m
+[0;32mI (293190) DHT11: Humidity: 57.0%, temperature: 30.4 C[0m
+[0;32mI (295210) DHT11: Humidity: 58.0%, temperature: 29.1 C[0m
+[0;32mI (297230) DHT11: Humidity: 58.0%, temperature: 29.1 C[0m
+[0;32mI (299250) DHT11: Humidity: 58.0%, temperature: 29.2 C[0m
+[0;32mI (301270) DHT11: Humidity: 58.0%, temperature: 29.1 C[0m
+[0;32mI (303290) DHT11: Humidity: 58.0%, temperature: 29.2 C[0m
+[0;32mI (305310) DHT11: Humidity: 58.0%, temperature: 29.5 C[0m
+[0;32mI (307330) DHT11: Humidity: 58.0%, temperature: 29.7 C[0m
+[0;32mI (309350) DHT11: Humidity: 58.0%, temperature: 29.9 C[0m
+[0;32mI (311370) DHT11: Humidity: 58.0%, temperature: 29.2 C[0m
+[0;32mI (313390) DHT11: Humidity: 57.0%, temperature: 29.5 C[0m
+[0;32mI (315410) DHT11: Humidity: 58.0%, temperature: 29.0 C[0m
+[0;32mI (317430) DHT11: Humidity: 58.0%, temperature: 29.8 C[0m
+[0;32mI (319450) DHT11: Humidity: 58.0%, temperature: 29.6 C[0m
+[0;32mI (321470) DHT11: Humidity: 58.0%, temperature: 29.3 C[0m
+[0;32mI (323490) DHT11: Humidity: 58.0%, temperature: 29.4 C[0m
+[0;32mI (325510) DHT11: Humidity: 58.0%, temperature: 29.8 C[0m
+[0;32mI (327530) DHT11: Humidity: 58.0%, temperature: 29.7 C[0m
+[0;32mI (329550) DHT11: Humidity: 58.0%, temperature: 29.5 C[0m
+[0;32mI (331570) DHT11: Humidity: 57.0%, temperature: 29.5 C[0m
+[0;32mI (333590) DHT11: Humidity: 58.0%, temperature: 29.8 C[0m
+[0;32mI (335610) DHT11: Humidity: 57.0%, temperature: 29.7 C[0m
+[0;32mI (337630) DHT11: Humidity: 57.0%, temperature: 29.2 C[0m
+[0;32mI (339650) DHT11: Humidity: 57.0%, temperature: 29.6 C[0m
+[0;32mI (341670) DHT11: Humidity: 57.0%, temperature: 29.0 C[0m
+[0;32mI (343690) DHT11: Humidity: 57.0%, temperature: 29.4 C[0m
+[0;32mI (345710) DHT11: Humidity: 57.0%, temperature: 29.5 C[0m
+[0;32mI (347730) DHT11: Humidity: 57.0%, temperature: 29.5 C[0m
+[0;32mI (349750) DHT11: Humidity: 57.0%, temperature: 29.0 C[0m
+[0;32mI (351770) DHT11: Humidity: 57.0%, temperature: 29.3 C[0m
+[0;32mI (353790) DHT11: Humidity: 57.0%, temperature: 29.1 C[0m
+[0;32mI (355810) DHT11: Humidity: 57.0%, temperature: 29.9 C[0m
+[0;32mI (357830) DHT11: Humidity: 57.0%, temperature: 29.1 C[0m
+[0;32mI (359850) DHT11: Humidity: 57.0%, temperature: 29.7 C[0m
+[0;32mI (361870) DHT11: Humidity: 57.0%, temperature: 29.0 C[0m
+[0;32mI (363890) DHT11: Humidity: 57.0%, temperature: 29.2 C[0m
+[0;32mI (365910) DHT11: Humidity: 57.0%, temperature: 29.6 C[0m
+[0;32mI (367930) DHT11: Humidity: 57.0%, temperature: 29.3 C[0m
+[0;32mI (369950) DHT11: Humidity: 57.0%, temperature: 29.2 C[0m
+[0;32mI (371970) DHT11: Humidity: 57.0%, temperature: 29.1 C[0m
+[0;32mI (373990) DHT11: Humidity: 58.0%, temperature: 29.5 C[0m
+[0;32mI (376010) DHT11: Humidity: 58.0%, temperature: 29.9 C[0m
+[0;32mI (378030) DHT11: Humidity: 57.0%, temperature: 29.4 C[0m
+[0;32mI (380050) DHT11: Humidity: 83.0%, temperature: 30.7 C[0m
+[0;32mI (382070) DHT11: Humidity: 81.0%, temperature: 30.9 C[0m
+[0;32mI (384090) DHT11: Humidity: 89.0%, temperature: 30.4 C[0m
+[0;32mI (386110) DHT11: Humidity: 91.0%, temperature: 31.2 C[0m
+[0;32mI (388130) DHT11: Humidity: 92.0%, temperature: 32.0 C[0m
+[0;32mI (390150) DHT11: Humidity: 92.0%, temperature: 31.6 C[0m
+[0;32mI (392170) DHT11: Humidity: 91.0%, temperature: 31.1 C[0m
+[0;32mI (394190) DHT11: Humidity: 91.0%, temperature: 30.7 C[0m
+[0;32mI (396210) DHT11: Humidity: 90.0%, temperature: 30.2 C[0m
+[0;32mI (398230) DHT11: Humidity: 89.0%, temperature: 30.9 C[0m
+[0;32mI (400250) DHT11: Humidity: 89.0%, temperature: 30.3 C[0m
+[0;32mI (402270) DHT11: Humidity: 88.0%, temperature: 30.9 C[0m
+[0;32mI (404290) DHT11: Humidity: 87.0%, temperature: 30.3 C[0m
+[0;32mI (406310) DHT11: Humidity: 86.0%, temperature: 30.6 C[0m
+[0;32mI (408330) DHT11: Humidity: 85.0%, temperature: 30.9 C[0m
+[0;32mI (410350) DHT11: Humidity: 84.0%, temperature: 30.3 C[0m
+[0;32mI (412370) DHT11: Humidity: 83.0%, temperature: 30.3 C[0m
+[0;32mI (414390) DHT11: Humidity: 82.0%, temperature: 30.5 C[0m
+[0;32mI (416410) DHT11: Humidity: 81.0%, temperature: 30.4 C[0m
+[0;32mI (418430) DHT11: Humidity: 80.0%, temperature: 30.4 C[0m
+[0;32mI (420450) DHT11: Humidity: 78.0%, temperature: 30.5 C[0m
+[0;32mI (422470) DHT11: Humidity: 78.0%, temperature: 30.5 C[0m
+[0;32mI (424490) DHT11: Humidity: 77.0%, temperature: 30.4 C[0m
+[0;32mI (426510) DHT11: Humidity: 77.0%, temperature: 30.2 C[0m
+[0;32mI (428530) DHT11: Humidity: 76.0%, temperature: 30.8 C[0m
+[0;32mI (430550) DHT11: Humidity: 75.0%, temperature: 30.5 C[0m
+[0;32mI (432570) DHT11: Humidity: 74.0%, temperature: 30.8 C[0m
+[0;32mI (434590) DHT11: Humidity: 73.0%, temperature: 30.4 C[0m
+[0;32mI (436610) DHT11: Humidity: 72.0%, temperature: 30.6 C[0m
+[0;32mI (438630) DHT11: Humidity: 71.0%, temperature: 30.6 C[0m
+[0;32mI (440650) DHT11: Humidity: 69.0%, temperature: 30.7 C[0m
+[0;32mI (442670) DHT11: Humidity: 69.0%, temperature: 30.1 C[0m
+[0;32mI (444690) DHT11: Humidity: 68.0%, temperature: 30.0 C[0m
+[0;32mI (446710) DHT11: Humidity: 67.0%, temperature: 30.0 C[0m
+[0;32mI (448730) DHT11: Humidity: 67.0%, temperature: 30.6 C[0m
+[0;32mI (450750) DHT11: Humidity: 66.0%, temperature: 30.1 C[0m
+[0;32mI (452770) DHT11: Humidity: 66.0%, temperature: 29.8 C[0m
+[0;32mI (454790) DHT11: Humidity: 65.0%, temperature: 29.2 C[0m
+[0;32mI (456810) DHT11: Humidity: 65.0%, temperature: 29.7 C[0m
+[0;32mI (458830) DHT11: Humidity: 64.0%, temperature: 29.9 C[0m
+[0;32mI (460850) DHT11: Humidity: 64.0%, temperature: 29.2 C[0m
+[0;32mI (462870) DHT11: Humidity: 63.0%, temperature: 29.5 C[0m
+[0;32mI (464890) DHT11: Humidity: 63.0%, temperature: 29.8 C[0m
+[0;32mI (466910) DHT11: Humidity: 63.0%, temperature: 29.6 C[0m
+[0;32mI (468930) DHT11: Humidity: 63.0%, temperature: 29.8 C[0m
+[0;32mI (470950) DHT11: Humidity: 63.0%, temperature: 29.7 C[0m
+[0;32mI (472970) DHT11: Humidity: 62.0%, temperature: 29.4 C[0m
+[0;32mI (474990) DHT11: Humidity: 62.0%, temperature: 29.3 C[0m
+[0;32mI (477010) DHT11: Humidity: 62.0%, temperature: 29.2 C[0m
+[0;32mI (479030) DHT11: Humidity: 61.0%, temperature: 29.7 C[0m
+[0;32mI (481050) DHT11: Humidity: 61.0%, temperature: 29.0 C[0m
+[0;32mI (483070) DHT11: Humidity: 61.0%, temperature: 29.7 C[0m
+[0;32mI (485090) DHT11: Humidity: 61.0%, temperature: 29.5 C[0m
+[0;32mI (487110) DHT11: Humidity: 60.0%, temperature: 29.8 C[0m
+[0;32mI (489130) DHT11: Humidity: 60.0%, temperature: 29.7 C[0m
+[0;32mI (491150) DHT11: Humidity: 60.0%, temperature: 29.5 C[0m
+[0;32mI (493170) DHT11: Humidity: 60.0%, temperature: 29.6 C[0m
+[0;32mI (495190) DHT11: Humidity: 60.0%, temperature: 29.0 C[0m
+[0;32mI (497210) DHT11: Humidity: 60.0%, temperature: 29.3 C[0m
+[0;32mI (499230) DHT11: Humidity: 59.0%, temperature: 29.3 C[0m
+[0;32mI (501250) DHT11: Humidity: 59.0%, temperature: 29.2 C[0m
+[0;32mI (503270) DHT11: Humidity: 59.0%, temperature: 29.2 C[0m
+[0;32mI (505290) DHT11: Humidity: 59.0%, temperature: 29.5 C[0m
+[0;32mI (507310) DHT11: Humidity: 59.0%, temperature: 29.9 C[0m
+[0;32mI (509330) DHT11: Humidity: 59.0%, temperature: 29.3 C[0m
+[0;32mI (511350) DHT11: Humidity: 59.0%, temperature: 29.7 C[0m
+[0;32mI (513370) DHT11: Humidity: 59.0%, temperature: 29.7 C[0m
+[0;32mI (515390) DHT11: Humidity: 59.0%, temperature: 29.6 C[0m
+[0;32mI (517410) DHT11: Humidity: 59.0%, temperature: 29.7 C[0m
